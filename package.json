@@ -25,12 +25,12 @@
     "puzzle",
     "retro"
   ],
-  "author": "Your Name",
+  "author": "Kevin Song",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/kevinmsong/MedTetris/issues"
   },
-  "homepage": "https://github.com/kevinmsong/MedTetris#readme",
+  "homepage": "https://kevinmsong.github.io/MedTetris/",
   "devDependencies": {},
   "dependencies": {}
 }
